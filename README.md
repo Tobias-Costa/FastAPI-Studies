@@ -20,7 +20,7 @@ Cada pasta ou módulo deste repositório acompanha os conceitos fundamentais abo
   - Validação automática de tipos, parâmetros de rota (*Path*), parâmetros de consulta (*Query*) e corpo de requisição (*Request Body*).
   - Serialização de respostas e tratamento de erros de validação.
 
-- [ ] **Capítulo 3: Improving Performance with Async**
+- [x] **Capítulo 3: Improving Performance with Async**
   - Programação assíncrona em Python (`async` / `await`) aplicada ao ecossistema ASGI (Starlette).
   - Gerenciamento de operações concorrentes e chamadas externas não-bloqueantes.
 
