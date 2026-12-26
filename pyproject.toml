@@ -1,0 +1,31 @@
+[tool.ruff]
+# Tamanho máximo da linha (padrão PEP 8 é 79, mas 88 ou 100 é o mais usado em FastAPI)
+line-length = 88
+target-version = "py312"
+
+# Pastas que o formatador deve ignorar
+exclude = [
+    ".venv",
+    "venv",
+    "__pycache__",
+    ".git",
+    "alembic",
+]
+
+[tool.ruff.format]
+# Aspas duplas (padrão do ecossistema Python/Black)
+quote-style = "double"
+# Indentação com espaços
+indent-style = "space"
+# Mantém vírgulas finais para diffs mais limpos no Git
+skip-magic-trailing-comma = false
+line-ending = "auto"
+
+[tool.ruff.lint]
+# Regras essenciais: Pyflakes (F), pycodestyle (E/W), ordenação de imports (I) e FastAPI (FAST)
+select = ["E", "W", "F", "I", "FAST"]
+ignore = []
+
+[tool.ruff.lint.isort]
+# Organiza os imports agrupando FastAPI/bibliotecas terceiras separadas dos seus módulos
+known-first-party = ["app"]
