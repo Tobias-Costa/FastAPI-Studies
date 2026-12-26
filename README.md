@@ -15,7 +15,7 @@ Cada pasta ou módulo deste repositório acompanha os conceitos fundamentais abo
   - Criação dos primeiros endpoints (`GET`, `POST`, `PUT`, `DELETE`).
   - Exploração e customização da documentação interativa automática (**Swagger UI** e **ReDoc**).
 
-- [] **Capítulo 2: Data Validation with Pydantic**
+- [x] **Capítulo 2: Data Validation with Pydantic**
   - Criação de schemas e modelos de dados com **Pydantic**.
   - Validação automática de tipos, parâmetros de rota (*Path*), parâmetros de consulta (*Query*) e corpo de requisição (*Request Body*).
   - Serialização de respostas e tratamento de erros de validação.
