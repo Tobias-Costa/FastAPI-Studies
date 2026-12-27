@@ -24,7 +24,7 @@ Cada pasta ou módulo deste repositório acompanha os conceitos fundamentais abo
   - Programação assíncrona em Python (`async` / `await`) aplicada ao ecossistema ASGI (Starlette).
   - Gerenciamento de operações concorrentes e chamadas externas não-bloqueantes.
 
-- [ ] **Capítulo 4: Working with Databases**
+- [x] **Capítulo 4: Working with Databases**
   - Integração com bancos de dados relacionais (SQLite / PostgreSQL).
   - Mapeamento Objeto-Relacional (ORM) com **SQLAlchemy** e gerenciamento de sessões via Injeção de Dependências (`Depends`).
   - Operações CRUD completas, paginação e relacionamentos entre tabelas.
